@@ -79,7 +79,7 @@
     "pack-manager"
   ],
   "dependencies": {
-    "@badeball/cypress-cucumber-preprocessor": "^23.2.0",
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
     "@cypress/webpack-preprocessor": "^7.0.1",
     "boxen": "^8.0.1",
     "buffer": "^6.0.3",
